@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./lazy-video.CRquSsB7.js";var r=document.querySelector(`#top video`);matchMedia(r.dataset.media).matches&&!e&&!t&&(n(r),r.play().catch(()=>{}));

@@ -1,0 +1,1 @@
+var e=navigator.connection,t=!!e?.saveData,n=/2g$/.test(e?.effectiveType??``);function r(e){for(let t of e.querySelectorAll(`source`))t.src=t.dataset.src;e.load()}export{t as n,n as r,r as t};
